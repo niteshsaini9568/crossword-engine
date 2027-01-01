@@ -1,0 +1,4 @@
+.env
+cache/
+outputs_sim/
+__pycache__/

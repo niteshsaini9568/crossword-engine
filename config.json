@@ -1,0 +1,11 @@
+{
+  "seed": 7,
+  "training_rounds": 5,
+  "comparison_days": 5,
+  "articles_per_topic": 12,
+  "words_per_article": 700,
+  "answers_per_topic": 14,
+  "min_pool": 24,
+  "layout_attempts": 1500,
+  "clue_rewrites": 3
+}
