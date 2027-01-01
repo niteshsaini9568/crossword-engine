@@ -1,7 +1,7 @@
 {
   "seed": 7,
   "training_rounds": 5,
-  "comparison_days": 5,
+  "comparison_days": 1,
   "articles_per_topic": 12,
   "words_per_article": 700,
   "answers_per_topic": 14,

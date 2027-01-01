@@ -20,7 +20,7 @@ class TestEngine(unittest.TestCase):
             run = Run(sim=True, fresh=True, out=Path(tmp))
             run.compare(run.train(), run.final(run.trained()))
             files = [f for d in ("rounds", "final", "comparison") for f in (Path(tmp) / d).glob("*.json")]
-            self.assertEqual(len(files), 5 + 3 + 5 * 2 + 3)
+            self.assertEqual(len(files), 5 + 3 + run.cfg["comparison_days"] * 2 + 3)
             for f in files:
                 self.assertEqual(check(read_json(f)), [], f.name)
             self.assertEqual(len(read_json(Path(tmp) / "improvement_log.json")), 5)
@@ -72,6 +72,16 @@ class TestEngine(unittest.TestCase):
         self.assertEqual(miner.verify(ok, art)["depth"], "body")
         self.assertIsNone(miner.verify({**ok, "answer": "KEEPER"}, art))
         self.assertIsNone(miner.verify({**ok, "evidence": "The striker scored twice in the final."}, art))
+
+    def test_sensitive_stories_and_word_fragments_are_rejected(self):
+        def verify(answer, headline, sentence):
+            art = {"A1": {"id": "A1", "topic": "sports", "headline": headline, "body": sentence}}
+            return miner.verify({"answer": answer, "article_id": "A1", "evidence": sentence}, art)
+        self.assertIsNone(verify("BUTTLER", "Cricketer could face charges over sexual assault", "The pub is co-owned by Jos Buttler and others."))
+        self.assertIsNone(verify("PITCHER", "Marlins name squad", "The club mourned the death of a young pitcher."))
+        self.assertIsNone(verify("NOR", "Storm hits coast", "A powerful nor'easter hit the coast overnight."))
+        self.assertIsNone(verify("LEWIN", "Leeds win again", "Dominic Calvert-Lewin scored twice for Leeds."))
+        self.assertTrue(verify("ENGLAND", "Late drama", "It was England's best result in many years."))
 
     def test_clue_leaks_are_caught(self):
         self.assertTrue(clues.code_problem("The bowlers took every last wicket", "BOWLER"))

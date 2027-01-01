@@ -13,12 +13,14 @@ Reply with only JSON: {"clues": {"<id>": "<clue>"}}
 Rules:
 - 4 to 16 words, about the news story given, true according to its text.
 - Must lead to exactly the answer given, matching its number and part of speech.
+- Never link a real person to a crime, allegation, death or scandal, even by association.
 - Never include the answer, a form of it, or its first letter or length.
 - Follow the directness asked for on each word."""
 CHECK = """You fact-check crossword clues against their source article.
 Reply with only JSON: {"results": {"<id>": {"ok": true or false, "problem": "<short reason, or empty>"}}}
 Mark ok false only if the clue states something the article does not support, does not fit the answer,
-fits another common word equally well given the story, or gives the answer away."""
+fits another common word equally well given the story, gives the answer away, is misleading or unkind about a real
+person, or makes a game of a crime, allegation, death or tragedy. Be strict: check every detail in the clue."""
 
 
 def code_problem(clue, answer):

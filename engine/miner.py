@@ -1,5 +1,11 @@
 """Find answers in the day's news. The LLM proposes; code verifies."""
+import re
 from .common import SIZE, TOPICS, fold, letters, tokens
+
+# Stories that should not become a game: crime, allegations, death and tragedy.
+SENSITIVE = re.compile(
+    r"\b(killed|dead|deaths?|died|dies|dying|murder\w*|rap(e|ed|ist)|sexual\w*|assault\w*|abus\w+|alleg\w+|accused|charged|"
+    r"police|suicide|stabb\w+|shootings?|terror\w*|massacre|obituary|cancer|funeral|mourn\w*|tragi?c\w*|tragedy|victims?|slur)\b", re.I)
 
 SYSTEM = """You pick answers for a daily news crossword that ordinary readers will enjoy.
 Reply with only JSON: {"answers": [{"answer": "...", "article_id": "...", "evidence": "...", "interest": 1-5}]}
@@ -8,6 +14,8 @@ Rules for each answer:
 - One word, letters A-Z, 3 to 9 letters, copied in the exact form it has in that article.
 - Central to the story, so that a clue about the story leads to it. No filler words.
 - Well-known names, places, roles, objects and events are good. Avoid obscure surnames.
+- For a person, use the name readers know them by, normally the surname, never a first name alone.
+- Skip stories about crime, allegations, death, illness or tragedy. Never use part of a hyphenated or joined word.
 - evidence: one sentence copied word for word from the article body, containing the answer.
 - Pick about half from words in the headline and half from words found only in the body.
 - Mix short and long words. Do not repeat a word or its plural."""
@@ -21,12 +29,19 @@ def verify(item, articles):
         return None
     if len(evidence) < 20 or evidence.lower() not in fold(a["body"]).lower() or word not in tokens(evidence):
         return None
+    if SENSITIVE.search(f"{a['headline']} {evidence}") or not whole_word(word, evidence):
+        return None
     try:
         interest = min(5, max(1, int(item.get("interest", 3))))
     except (TypeError, ValueError):
         interest = 3
     return {"answer": word, "article": a["id"], "topic": a["topic"], "evidence": evidence,
             "depth": "headline" if word in tokens(a["headline"]) else "body", "interest": interest}
+
+
+def whole_word(word, text):
+    """True if the word stands alone: not NOR in nor'easter or LEWIN in Calvert-Lewin. A plain 's is fine."""
+    return bool(re.search(rf"(?<![\w'-]){word}(?![\w-]|'\w\w)", text, re.I))
 
 
 def same_word(a, b):
