@@ -1,0 +1,68 @@
+{
+  "policy_version": 0,
+  "crossings": 8,
+  "pool_size": 29,
+  "predicted_solved": {
+    "sports_fan": 4.84,
+    "entertainment_fan": 4.94,
+    "current_affairs_fan": 5.41
+  },
+  "design": {
+    "1D": {
+      "answer": "GATTUSO",
+      "clue": "The Italian football manager who told his team to shut up and start pedalling.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "SANTIAGO",
+      "clue": "The Chilean city where the governor wants mining licences revoked following a toxic spill.",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "3D": {
+      "answer": "RAHUL",
+      "clue": "The Indian cricketer who averaged seventy-six runs across five test matches this year.",
+      "topic": "sports",
+      "depth": "body",
+      "level": 1
+    },
+    "4A": {
+      "answer": "ALTMAN",
+      "clue": "The OpenAI co-founder and tech executive portrayed by Andrew Garfield in the biopic Artificial.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "5D": {
+      "answer": "XTC",
+      "clue": "The English band that recorded the festive song Thanks for Christmas.",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 3
+    },
+    "6D": {
+      "answer": "ANDRES",
+      "clue": "The chef and founder of World Central Kitchen who is providing aid in Gaza.",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "7A": {
+      "answer": "CHIPS",
+      "clue": "The advanced computing components at the centre of a trade dispute between China and the US.",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "8A": {
+      "answer": "CONGRESS",
+      "clue": "The US legislative body that Democrats are set to take control of in the coming weeks.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 3
+    }
+  }
+}

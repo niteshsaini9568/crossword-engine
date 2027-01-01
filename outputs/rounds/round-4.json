@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-27",
+  "grid": [
+    "#BASTILLE",
+    "###K####I",
+    "#D#E####S",
+    "BURNHAM#E",
+    "#N#E#R##N",
+    "#N#S#T##K",
+    "#E##PEDRO",
+    "#####T##T",
+    "#DURGA###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "BASTILLE",
+      "clue": "Infamous Parisian fortress and prison featured in the classic Dickens novel's opening chapters.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A Tale of Two Cities review – there are no best of times in this dire Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/a-tale-of-two-cities-review-bbc-kit-harrington-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SKENES",
+      "clue": "American professional baseball pitcher who recently announced his engagement to a gymnastics star.",
+      "topic": "sports",
+      "source": {
+        "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EISENKOT",
+      "clue": "Israeli official who recently took over as the nation's head of government",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+        "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "DUNNE",
+      "clue": "Former collegiate gymnast and social media personality who recently announced her upcoming marriage.",
+      "topic": "sports",
+      "source": {
+        "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "Politician who is advocating for the transfer of Russian assets to assist Ukraine",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+        "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "ARTETA",
+      "clue": "Spanish manager currently leading the Arsenal football club in the English Premier League.",
+      "topic": "sports",
+      "source": {
+        "title": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true",
+        "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "PEDRO",
+      "clue": "Brazilian striker who scored three goals for his club before leaving with an injury",
+      "topic": "sports",
+      "source": {
+        "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+        "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "DURGA",
+      "clue": "Deity whose depiction in a recent Bollywood film scene led to protests and removal.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LIVVY"
+        },
+        {
+          "word": "6D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "7A",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "5A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "SKENES"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "JOAO"
+        },
+        {
+          "word": "4D",
+          "guess": "LIVVY"
+        },
+        {
+          "word": "8A",
+          "guess": "DURGA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "5A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "SKENES"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "4D",
+          "guess": "LIVVY"
+        },
+        {
+          "word": "7A",
+          "guess": "PEDRO"
+        },
+        {
+          "word": "3D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "5A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2D",
+          "guess": "SKENES"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "BASTILLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

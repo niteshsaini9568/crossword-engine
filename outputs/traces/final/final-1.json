@@ -1,0 +1,68 @@
+{
+  "policy_version": 5,
+  "crossings": 7,
+  "pool_size": 28,
+  "predicted_solved": {
+    "sports_fan": 4.62,
+    "entertainment_fan": 4.86,
+    "current_affairs_fan": 4.8
+  },
+  "design": {
+    "1A": {
+      "answer": "EVERTON",
+      "clue": "Merseyside football team struggling for a win in the Premier League",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "TOSCA",
+      "clue": "Puccini opera that famously starred a trailblazing soprano on television",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 3
+    },
+    "3D": {
+      "answer": "NEWSROOM",
+      "clue": "Sorkin drama series set within a high-pressure cable news network",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "4A": {
+      "answer": "GIBBS",
+      "clue": "Lions running back who scored twice in a victory over the Giants",
+      "topic": "sports",
+      "depth": "body",
+      "level": 3
+    },
+    "5D": {
+      "answer": "BURNHAM",
+      "clue": "British Prime Minister who has avoided directly condemning US military actions",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "6D": {
+      "answer": "SORKIN",
+      "clue": "Writer and creator behind the critically acclaimed drama The West Wing",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "7A": {
+      "answer": "BROOK",
+      "clue": "England cricketer described by Joe Root as a genius despite recent struggles",
+      "topic": "sports",
+      "depth": "body",
+      "level": 3
+    },
+    "8A": {
+      "answer": "GEMINI",
+      "clue": "Google artificial intelligence models that were targeted in a recent data theft",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "policy_version": 2,
+  "crossings": 7,
+  "pool_size": 44,
+  "predicted_solved": {
+    "sports_fan": 5.79,
+    "entertainment_fan": 5.36,
+    "current_affairs_fan": 5.48
+  },
+  "design": {
+    "1A": {
+      "answer": "ARSENAL",
+      "clue": "A professional football club based in London seeking better defensive balance under their manager.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "SUCHET",
+      "clue": "The actor who portrays a mysterious patron in a festive holiday television special.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "3D": {
+      "answer": "BURNHAM",
+      "clue": "A political figure whose regional 10-year strategy is hindered by the rising prevalence of narcotics.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 1
+    },
+    "4A": {
+      "answer": "DOKU",
+      "clue": "The winger who scored a decisive goal for Manchester City in a recent league victory.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "5A": {
+      "answer": "EVERTON",
+      "clue": "A struggling Premier League football club currently facing a winless streak and fan frustration.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "6D": {
+      "answer": "ELBA",
+      "clue": "The actor and presenter who highlights the positive impact of a charitable organization in a documentary.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "7D": {
+      "answer": "ROOT",
+      "clue": "The national cricket captain who required a medical scan after colliding with a boundary marker.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "8A": {
+      "answer": "OPENAI",
+      "clue": "The technology firm responsible for launching the chatbot that triggered the ongoing artificial intelligence boom.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 1
+    }
+  }
+}

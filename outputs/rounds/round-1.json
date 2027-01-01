@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-24",
+  "grid": [
+    "###FOREST",
+    "########R",
+    "#HART###I",
+    "#A######B",
+    "#L#DOUMBE",
+    "#E##X####",
+    "#SEYFRIED",
+    "####A####",
+    "#LEMMINGS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "FOREST",
+      "clue": "Nottingham football club that uses a calculated recruitment strategy to find value in players",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+        "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TRIBE",
+      "clue": "Cricket player whose potential illness might open a spot for a teammate in England's side",
+      "topic": "sports",
+      "source": {
+        "title": "Fearless Tribe’s debut reminded me of Alastair Cook and he must keep England place if fit",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/asa-tribe-england-south-africa-cricket-second-test-alastair-cook",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "HART",
+      "clue": "Comedian and actress who serves as the host for the new show Celebrity Parlour Games",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "HALES",
+      "clue": "English cricketer who is pursuing legal action after being blocked from an overseas league",
+      "topic": "sports",
+      "source": {
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "DOUMBE",
+      "clue": "French kickboxing champion who knocked out a YouTuber in a professional boxing match",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "OXFAM",
+      "clue": "International charity included on a controversial blocklist created by a political party",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "SEYFRIED",
+      "clue": "Actress who portrays an audience surrogate in a scene involving a dinner with Nathan Fielder",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sex! Demons! Awkwardness! Writers on the most unforgettable movie moments of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/24/best-movie-moments-2026",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "LEMMINGS",
+      "clue": "Arctic rodents known for a myth about cliff-jumping that scientists are now re-examining",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+        "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HART"
+        },
+        {
+          "word": "1A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "2D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "4A",
+          "guess": "DOUMBE"
+        },
+        {
+          "word": "7A",
+          "guess": "LEMMINGS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "HART"
+        },
+        {
+          "word": "2D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "7A",
+          "guess": "LEMMINGS"
+        },
+        {
+          "word": "1A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "4A",
+          "guess": "DOUGBE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "3A",
+          "guess": "HART"
+        },
+        {
+          "word": "3D",
+          "guess": "HALES"
+        },
+        {
+          "word": "7A",
+          "guess": "LEMMINGS"
+        },
+        {
+          "word": "2D",
+          "guess": "TRIBE"
+        },
+        {
+          "word": "4A",
+          "guess": "DOUGBE"
+        },
+        {
+          "word": "5D",
+          "guess": "SHELTER"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "policy_version": 0,
+  "crossings": 9,
+  "pool_size": 27,
+  "predicted_solved": {
+    "sports_fan": 5.23,
+    "entertainment_fan": 4.94,
+    "current_affairs_fan": 5.12
+  },
+  "design": {
+    "1D": {
+      "answer": "DOWMAN",
+      "clue": "The young Arsenal prospect who recently signed his first professional contract with the club.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "LEEDS",
+      "clue": "The Premier League city whose football club currently employs striker Dominic Calvert-Lewin.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "3D": {
+      "answer": "MATILDAS",
+      "clue": "The national women's football team from Australia currently aiming for World Cup glory.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "4A": {
+      "answer": "OPENAI",
+      "clue": "The artificial intelligence company co-founded by Sam Altman that famously saw its CEO fired and rehired.",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 3
+    },
+    "5D": {
+      "answer": "EUROPE",
+      "clue": "The continent where left-leaning social democracies have recently faced significant electoral challenges.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 1
+    },
+    "6A": {
+      "answer": "MADRID",
+      "clue": "The Spanish football giant that recently completed the signing of academy prospect JJ Gabriel.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "7A": {
+      "answer": "DEMOS",
+      "clue": "The thinktank whose research highlighted regional disparities in public investment across the United Kingdom.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 3
+    },
+    "8A": {
+      "answer": "HEIST",
+      "clue": "The genre of the new Minnie Driver thriller series where a gunman holds hostages at a bank.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    }
+  }
+}

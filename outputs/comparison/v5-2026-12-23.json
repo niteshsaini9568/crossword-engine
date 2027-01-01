@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "v5-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "ALTMAN###",
+    "N##A##S##",
+    "D##R#SAKA",
+    "R##E##N##",
+    "E##S#XTC#",
+    "S##C##I##",
+    "##MALPASO",
+    "######G##",
+    "##NGUMOHA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ALTMAN",
+      "clue": "OpenAI co-founder and subject of the new biopic Artificial, this tech leader is surname-only.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+        "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ANDRES",
+      "clue": "The chef behind World Central Kitchen, this humanitarian is pushing for aid access in Gaza.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+        "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MARESCA",
+      "clue": "The Manchester City manager defending his goalkeeper after a high-profile error against Hull.",
+      "topic": "sports",
+      "source": {
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SANTIAGO",
+      "clue": "Claudio Orrego, the regional governor calling for mining operations to cease over toxic water spills.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+        "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "SAKA",
+      "clue": "Arsenal forward whose return from a thigh injury is being carefully managed by his club.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "XTC",
+      "clue": "English band whose festive song Thanks for Christmas is a recommended alternative to holiday classics.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
+        "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "MALPASO",
+      "clue": "Clint Eastwood's own production company, named after a creek and meaning 'bad step' in Spanish.",
+      "topic": "entertainment",
+      "source": {
+        "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "NGUMOHA",
+      "clue": "Liverpool winger who remains at the club despite ongoing transfer rumors linking him to Bayern.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "ANDRES"
+        },
+        {
+          "word": "2D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "3D",
+          "guess": "SANTIAGO"
+        },
+        {
+          "word": "4A",
+          "guess": "SAKA"
+        },
+        {
+          "word": "7A",
+          "guess": "NGUMOHA"
+        },
+        {
+          "word": "5A",
+          "guess": "XTC"
+        },
+        {
+          "word": "6A",
+          "guess": "MALPASO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "ANDRES"
+        },
+        {
+          "word": "4A",
+          "guess": "SAKA"
+        },
+        {
+          "word": "2D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "7A",
+          "guess": "NGUMOHA"
+        },
+        {
+          "word": "3D",
+          "guess": "SANTIAGO"
+        },
+        {
+          "word": "5A",
+          "guess": "XTC"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "ANDRES"
+        },
+        {
+          "word": "4A",
+          "guess": "SAKA"
+        },
+        {
+          "word": "2D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "3D",
+          "guess": "SANTIAGO"
+        },
+        {
+          "word": "7A",
+          "guess": "NGUMOHA"
+        },
+        {
+          "word": "5A",
+          "guess": "XTC"
+        },
+        {
+          "word": "6A",
+          "guess": "MALPASO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

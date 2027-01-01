@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "R########",
+    "O#C#S###C",
+    "G#H#N#R#A",
+    "EFIRA#U#I",
+    "N#E#P#B#C",
+    "##S#C#I#E",
+    "#RASHFORD",
+    "####A###O",
+    "TRAITORS#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ROGEN",
+      "clue": "The actor who received an unsolicited critique of his appearance from a novelist.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "CHIESA",
+      "clue": "The Liverpool forward who netted a goal with his very first touch of the match",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "SNAPCHAT",
+      "clue": "The mobile app company that agreed to pay millions to settle child privacy lawsuits.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CAICEDO",
+      "clue": "The Chelsea midfielder who was instrumental in his team's dominant victory against Ipswich.",
+      "topic": "sports",
+      "source": {
+        "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+        "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "RUBIO",
+      "clue": "The American official who contacted a member of the Castro family regarding regional tensions.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+        "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "EFIRA",
+      "clue": "The Belgian-born star of French cinema who overcame early career self-doubt to find success.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "RASHFORD",
+      "clue": "The Manchester United forward praised by his captain for playing with renewed joy.",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "TRAITORS",
+      "clue": "The reality competition series featuring backstabbing contestants that has spawned numerous international spin-offs.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Secret Genius of The Traitors review – so pointless even Hannah Fry asks ‘how has this ended up being my job?’",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/the-secret-genius-of-the-traitors-review-so-pointless-even-hannah-fry-asks-how-has-this-ended-up-being-my-job",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "7A",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "6A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "3D",
+          "guess": "SNAPCHAT"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "CAICEDO"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "3D",
+          "guess": "SNAPCHAT"
+        },
+        {
+          "word": "6A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "7A",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "CAICEDO"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SNAPCHAT"
+        },
+        {
+          "word": "1D",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "6A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAITORS"
+        },
+        {
+          "word": "7A",
+          "guess": "RASHFORD"
+        },
+        {
+          "word": "2D",
+          "guess": "JOTA"
+        },
+        {
+          "word": "4D",
+          "guess": "CAICEDO"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

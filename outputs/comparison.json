@@ -1,0 +1,129 @@
+{
+  "days": [
+    {
+      "date": "2026-12-23",
+      "v0": {
+        "solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 6,
+          "current_affairs_fan": 6
+        },
+        "off_target": 0,
+        "personas_on_target": 3
+      },
+      "v5": {
+        "solved": {
+          "sports_fan": 8,
+          "entertainment_fan": 7,
+          "current_affairs_fan": 8
+        },
+        "off_target": 5,
+        "personas_on_target": 0
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "v0": {
+        "solved": {
+          "sports_fan": 7,
+          "entertainment_fan": 5,
+          "current_affairs_fan": 5
+        },
+        "off_target": 1,
+        "personas_on_target": 2
+      },
+      "v5": {
+        "solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 5,
+          "current_affairs_fan": 5
+        },
+        "off_target": 0,
+        "personas_on_target": 3
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "v0": {
+        "solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 6,
+          "current_affairs_fan": 6
+        },
+        "off_target": 0,
+        "personas_on_target": 3
+      },
+      "v5": {
+        "solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 6,
+          "current_affairs_fan": 6
+        },
+        "off_target": 0,
+        "personas_on_target": 3
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "v0": {
+        "solved": {
+          "sports_fan": 6,
+          "entertainment_fan": 4,
+          "current_affairs_fan": 6
+        },
+        "off_target": 1,
+        "personas_on_target": 2
+      },
+      "v5": {
+        "solved": {
+          "sports_fan": 7,
+          "entertainment_fan": 7,
+          "current_affairs_fan": 7
+        },
+        "off_target": 3,
+        "personas_on_target": 0
+      }
+    }
+  ],
+  "summary": {
+    "v0": {
+      "personas_on_target": "10 of 12",
+      "average_words_off_target": 0.17
+    },
+    "v5": {
+      "personas_on_target": "6 of 12",
+      "average_words_off_target": 0.67
+    },
+    "days": {
+      "better": 1,
+      "same": 1,
+      "worse": 2
+    }
+  },
+  "solved_without_reading_any_news": [
+    {
+      "date": "2026-12-29",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "solved": {
+        "sports_fan": 0,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 0
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "solved": {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      }
+    }
+  ]
+}

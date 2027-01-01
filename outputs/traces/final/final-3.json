@@ -1,0 +1,68 @@
+{
+  "policy_version": 5,
+  "crossings": 9,
+  "pool_size": 27,
+  "predicted_solved": {
+    "sports_fan": 4.69,
+    "entertainment_fan": 4.78,
+    "current_affairs_fan": 5.07
+  },
+  "design": {
+    "1D": {
+      "answer": "DOWMAN",
+      "clue": "Arsenal teenager who recently signed his first professional contract at age seventeen.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "LEEDS",
+      "clue": "The Premier League football club that currently employs striker Dominic Calvert-Lewin at Elland Road",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "3D": {
+      "answer": "MATILDAS",
+      "clue": "Australian women's national football team still searching for their first major trophy.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "4A": {
+      "answer": "OPENAI",
+      "clue": "Tech company that developed the ChatGPT artificial intelligence platform.",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 3
+    },
+    "5D": {
+      "answer": "EUROPE",
+      "clue": "Continent where social democratic political parties have recently faced an electoral slump.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 2
+    },
+    "6A": {
+      "answer": "MADRID",
+      "clue": "Spanish football giant that recently secured the signing of teenager JJ Gabriel.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "7A": {
+      "answer": "DEMOS",
+      "clue": "Thinktank that reported on regional investment disparities in British public financial institutions.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 1
+    },
+    "8A": {
+      "answer": "HEIST",
+      "clue": "Genre of thriller series starring Minnie Driver that features a bank hostage situation.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    }
+  }
+}

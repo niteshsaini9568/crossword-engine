@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-26",
+  "grid": [
+    "ARSENAL##",
+    "##U#####B",
+    "##C##DOKU",
+    "##H#####R",
+    "##EVERTON",
+    "R#T#L###H",
+    "O###B###A",
+    "OPENAI##M",
+    "T########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ARSENAL",
+      "clue": "A professional football club based in London seeking better defensive balance under their manager.",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+        "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SUCHET",
+      "clue": "The actor who portrays a mysterious patron in a festive holiday television special.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "BURNHAM",
+      "clue": "A political figure whose regional 10-year strategy is hindered by the rising prevalence of narcotics.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "DOKU",
+      "clue": "The winger who scored a decisive goal for Manchester City in a recent league victory.",
+      "topic": "sports",
+      "source": {
+        "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "EVERTON",
+      "clue": "A struggling Premier League football club currently facing a winless streak and fan frustration.",
+      "topic": "sports",
+      "source": {
+        "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+        "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 5,
+      "answer": "ELBA",
+      "clue": "The actor and presenter who highlights the positive impact of a charitable organization in a documentary.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "ROOT",
+      "clue": "The national cricket captain who required a medical scan after colliding with a boundary marker.",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "OPENAI",
+      "clue": "The technology firm responsible for launching the chatbot that triggered the ongoing artificial intelligence boom.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The year the big tech backlash got real",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DOKU"
+        },
+        {
+          "word": "7D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "1A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "8A",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "2D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "5A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DOKU"
+        },
+        {
+          "word": "7D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "2D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "5A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "1A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "DOKU"
+        },
+        {
+          "word": "7D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "8A",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "1A",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "2D",
+          "guess": "SUCHET"
+        },
+        {
+          "word": "5A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

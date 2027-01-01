@@ -1,0 +1,68 @@
+{
+  "policy_version": 0,
+  "crossings": 7,
+  "pool_size": 28,
+  "predicted_solved": {
+    "sports_fan": 5.48,
+    "entertainment_fan": 5.41,
+    "current_affairs_fan": 5.02
+  },
+  "design": {
+    "1A": {
+      "answer": "EVERTON",
+      "clue": "Merseyside football team struggling for a win in the Premier League",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "TOSCA",
+      "clue": "Puccini opera that featured a historic television performance by Leontyne Price",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 3
+    },
+    "3D": {
+      "answer": "NEWSROOM",
+      "clue": "The workplace setting of a fictional cable channel drama series created by Aaron Sorkin.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "4A": {
+      "answer": "GIBBS",
+      "clue": "Detroit Lions running back who scored twice against the New York Giants",
+      "topic": "sports",
+      "depth": "body",
+      "level": 3
+    },
+    "5D": {
+      "answer": "BURNHAM",
+      "clue": "Prime Minister who has avoided directly condemning recent US military actions",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "6D": {
+      "answer": "SORKIN",
+      "clue": "Writer and creator of the acclaimed television drama The West Wing",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "7A": {
+      "answer": "BROOK",
+      "clue": "England cricketer whom Joe Root defended as a genius despite recent poor form",
+      "topic": "sports",
+      "depth": "body",
+      "level": 3
+    },
+    "8A": {
+      "answer": "GEMINI",
+      "clue": "Google artificial intelligence models targeted in a recent cybersecurity breach",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    }
+  }
+}

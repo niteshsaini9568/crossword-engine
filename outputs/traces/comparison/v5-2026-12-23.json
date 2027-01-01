@@ -1,0 +1,68 @@
+{
+  "policy_version": 5,
+  "crossings": 7,
+  "pool_size": 29,
+  "predicted_solved": {
+    "sports_fan": 5.09,
+    "entertainment_fan": 5.66,
+    "current_affairs_fan": 5.46
+  },
+  "design": {
+    "1A": {
+      "answer": "ALTMAN",
+      "clue": "OpenAI co-founder and subject of the new biopic Artificial, this tech leader is surname-only.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "1D": {
+      "answer": "ANDRES",
+      "clue": "The chef behind World Central Kitchen, this humanitarian is pushing for aid access in Gaza.",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "MARESCA",
+      "clue": "The Manchester City manager defending his goalkeeper after a high-profile error against Hull.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "3D": {
+      "answer": "SANTIAGO",
+      "clue": "Claudio Orrego, the regional governor calling for mining operations to cease over toxic water spills.",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "4A": {
+      "answer": "SAKA",
+      "clue": "Arsenal forward whose return from a thigh injury is being carefully managed by his club.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "5A": {
+      "answer": "XTC",
+      "clue": "English band whose festive song Thanks for Christmas is a recommended alternative to holiday classics.",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 3
+    },
+    "6A": {
+      "answer": "MALPASO",
+      "clue": "Clint Eastwood's own production company, named after a creek and meaning 'bad step' in Spanish.",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 3
+    },
+    "7A": {
+      "answer": "NGUMOHA",
+      "clue": "Liverpool winger who remains at the club despite ongoing transfer rumors linking him to Bayern.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    }
+  }
+}

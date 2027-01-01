@@ -1,0 +1,68 @@
+{
+  "policy_version": 3,
+  "crossings": 8,
+  "pool_size": 30,
+  "predicted_solved": {
+    "sports_fan": 5.07,
+    "entertainment_fan": 4.68,
+    "current_affairs_fan": 4.84
+  },
+  "design": {
+    "1A": {
+      "answer": "BASTILLE",
+      "clue": "Infamous Parisian fortress and prison featured in the classic Dickens novel's opening chapters.",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 3
+    },
+    "2D": {
+      "answer": "SKENES",
+      "clue": "American professional baseball pitcher who recently announced his engagement to a gymnastics star.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "3D": {
+      "answer": "EISENKOT",
+      "clue": "Israeli official who recently took over as the nation's head of government",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 3
+    },
+    "4D": {
+      "answer": "DUNNE",
+      "clue": "Former collegiate gymnast and social media personality who recently announced her upcoming marriage.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "5A": {
+      "answer": "BURNHAM",
+      "clue": "Politician who is advocating for the transfer of Russian assets to assist Ukraine",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "6D": {
+      "answer": "ARTETA",
+      "clue": "Spanish manager currently leading the Arsenal football club in the English Premier League.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "7A": {
+      "answer": "PEDRO",
+      "clue": "Brazilian striker who scored three goals for his club before leaving with an injury",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "8A": {
+      "answer": "DURGA",
+      "clue": "Deity whose depiction in a recent Bollywood film scene led to protests and removal.",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 3
+    }
+  }
+}

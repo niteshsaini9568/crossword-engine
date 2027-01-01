@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "v0-2026-12-31",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#########",
+    "D#L#M####",
+    "OPENAI###",
+    "W#E#T##E#",
+    "MADRID#U#",
+    "A#S#L##R#",
+    "N###DEMOS",
+    "####A##P#",
+    "#HEIST#E#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "DOWMAN",
+      "clue": "The young Arsenal prospect who recently signed his first professional contract with the club.",
+      "topic": "sports",
+      "source": {
+        "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+        "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "LEEDS",
+      "clue": "The Premier League city whose football club currently employs striker Dominic Calvert-Lewin.",
+      "topic": "sports",
+      "source": {
+        "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+        "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "MATILDAS",
+      "clue": "The national women's football team from Australia currently aiming for World Cup glory.",
+      "topic": "sports",
+      "source": {
+        "title": "Matildas and Wallabies lead World Cup hopes: Australia’s sporting highlights for 2027",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/australia-sporting-highlights-2027-matildas-wallabies-cricket-tennis-gout",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "OPENAI",
+      "clue": "The artificial intelligence company co-founded by Sam Altman that famously saw its CEO fired and rehired.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+        "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "EUROPE",
+      "clue": "The continent where left-leaning social democracies have recently faced significant electoral challenges.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Don’t fight the politics of division with further division",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/dont-fight-the-politics-of-division-with-further-division",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MADRID",
+      "clue": "The Spanish football giant that recently completed the signing of academy prospect JJ Gabriel.",
+      "topic": "sports",
+      "source": {
+        "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+        "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "DEMOS",
+      "clue": "The thinktank whose research highlighted regional disparities in public investment across the United Kingdom.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "HEIST",
+      "clue": "The genre of the new Minnie Driver thriller series where a gunman holds hostages at a bank.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "1D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "3D",
+          "guess": "MATILDAS"
+        },
+        {
+          "word": "4A",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "HEIST"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "2D",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "3D",
+          "guess": "MATILDAS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "1D",
+          "guess": "DOWMAN"
+        },
+        {
+          "word": "2D",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "3D",
+          "guess": "MATILDAS"
+        },
+        {
+          "word": "8A",
+          "guess": "HEIST"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "EUROPE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "policy_version": 0,
+  "crossings": 7,
+  "pool_size": 26,
+  "predicted_solved": {
+    "sports_fan": 5.39,
+    "entertainment_fan": 5.1,
+    "current_affairs_fan": 5.11
+  },
+  "design": {
+    "1A": {
+      "answer": "FOREST",
+      "clue": "Nottingham football club that uses a calculated recruitment strategy to find value in players",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "TRIBE",
+      "clue": "Cricket player whose potential illness might open a spot for a teammate in England's side",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "3A": {
+      "answer": "HART",
+      "clue": "Comedian and actress who serves as the host for the new show Celebrity Parlour Games",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "3D": {
+      "answer": "HALES",
+      "clue": "English cricketer who is pursuing legal action after being blocked from an overseas league",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "4A": {
+      "answer": "DOUMBE",
+      "clue": "French kickboxing champion who knocked out a YouTuber in a professional boxing match",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "5D": {
+      "answer": "OXFAM",
+      "clue": "International charity included on a controversial blocklist created by a political party",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 1
+    },
+    "6A": {
+      "answer": "SEYFRIED",
+      "clue": "Actress who portrays an audience surrogate in a scene involving a dinner with Nathan Fielder",
+      "topic": "entertainment",
+      "depth": "body",
+      "level": 1
+    },
+    "7A": {
+      "answer": "LEMMINGS",
+      "clue": "Arctic rodents known for a myth about cliff-jumping that scientists are now re-examining",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    }
+  }
+}

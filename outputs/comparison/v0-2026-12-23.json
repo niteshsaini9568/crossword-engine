@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "v0-2026-12-23",
+  "news_date": "2026-12-23",
+  "grid": [
+    "####G####",
+    "##S#A#R##",
+    "##ALTMAN#",
+    "X#N#T#H#A",
+    "T#T#U#U#N",
+    "CHIPS#L#D",
+    "##A#O###R",
+    "##G#####E",
+    "#CONGRESS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "GATTUSO",
+      "clue": "The Italian football manager who told his team to shut up and start pedalling.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory",
+        "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "SANTIAGO",
+      "clue": "The Chilean city where the governor wants mining licences revoked following a toxic spill.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+        "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "RAHUL",
+      "clue": "The Indian cricketer who averaged seventy-six runs across five test matches this year.",
+      "topic": "sports",
+      "source": {
+        "title": "The Spin",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "ALTMAN",
+      "clue": "The OpenAI co-founder and tech executive portrayed by Andrew Garfield in the biopic Artificial.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘He certainly doesn’t fit the tech bro description’: who is the real Sam Altman?",
+        "url": "https://www.theguardian.com/film/2026/dec/23/sam-altman-artificial-movie",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "XTC",
+      "clue": "The English band that recorded the festive song Thanks for Christmas.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Can’t understand why it is ignored’: readers’ favourite lesser-known Christmas songs",
+        "url": "https://www.theguardian.com/music/2026/dec/23/readers-favourite-lesser-known-christmas-songs-rare-obscure-music",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "ANDRES",
+      "clue": "The chef and founder of World Central Kitchen who is providing aid in Gaza.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+        "url": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CHIPS",
+      "clue": "The advanced computing components at the centre of a trade dispute between China and the US.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+        "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "CONGRESS",
+      "clue": "The US legislative body that Democrats are set to take control of in the coming weeks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+        "url": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ANDRES"
+        },
+        {
+          "word": "4A",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "GATTUSO"
+        },
+        {
+          "word": "2D",
+          "guess": "SANTIAGO"
+        },
+        {
+          "word": "7A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "8A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "GATTUSO"
+        },
+        {
+          "word": "6D",
+          "guess": "ANDRES"
+        },
+        {
+          "word": "2D",
+          "guess": "SANTIAGO"
+        },
+        {
+          "word": "7A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "8A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ANDRES"
+        },
+        {
+          "word": "4A",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "GATTUSO"
+        },
+        {
+          "word": "7A",
+          "guess": "CHIPS"
+        },
+        {
+          "word": "2D",
+          "guess": "SANTIAGO"
+        },
+        {
+          "word": "8A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

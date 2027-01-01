@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "####OCEAN",
+    "###S#O##A",
+    "###H#R##T",
+    "#CROSBY#A",
+    "T##E#E##N",
+    "R##G#R##Z",
+    "U#RAYA###",
+    "M##Z#N###",
+    "PATER####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "OCEAN",
+      "clue": "R&B artist whose latest song explores festive loneliness and new year resolve.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frank Ocean’s first song in six years stunningly evokes Christmas heartache – and new year’s resolve",
+        "url": "https://www.theguardian.com/music/2026/dec/28/frank-ocean-first-song-in-six-years-untitled-review",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CORBERAN",
+      "clue": "Former West Brom manager currently in talks to become Ipswich's new head coach.",
+      "topic": "sports",
+      "source": {
+        "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NATANZ",
+      "clue": "County site where the US Space Force reportedly observed limited activity.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+        "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "SHOEGAZE",
+      "clue": "Genre of music featuring heavy guitar distortion and dreamy, overwhelming soundscapes.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shoegaze rippers, raw gay anthems – and is this Dexys’ last stand? Five-star albums you may have missed this year",
+        "url": "https://www.theguardian.com/music/2026/dec/28/five-star-albums-2026-dexys-star-moles-alewya",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "CROSBY",
+      "clue": "Legendary singer who broke a US chart record with his festive album.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "TRUMP",
+      "clue": "US leader who announced an attack on Havana through his own social media platform.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flashbacks to 1962: Havana raid stirs memories of Cuban missile crisis",
+        "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "RAYA",
+      "clue": "Arsenal goalkeeper who believes the Premier League is becoming more difficult each season.",
+      "topic": "sports",
+      "source": {
+        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "PATER",
+      "clue": "Teenage Northampton full-back who starred in a thrilling rugby victory at Twickenham.",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "RAYA"
+        },
+        {
+          "word": "5A",
+          "guess": "BING"
+        },
+        {
+          "word": "2D",
+          "guess": "CORBERAN"
+        },
+        {
+          "word": "6D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "1A",
+          "guess": "FRANK"
+        },
+        {
+          "word": "8A",
+          "guess": "PATER"
+        },
+        {
+          "word": "4D",
+          "guess": "SHOESHOE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "1A",
+          "guess": "OCEAN"
+        },
+        {
+          "word": "7A",
+          "guess": "RAYA"
+        },
+        {
+          "word": "2D",
+          "guess": "CORBERAN"
+        },
+        {
+          "word": "6D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "8A",
+          "guess": "PATER"
+        },
+        {
+          "word": "4D",
+          "guess": "SHOEGAZE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7A",
+          "guess": "RAYA"
+        },
+        {
+          "word": "1A",
+          "guess": "FRANK"
+        },
+        {
+          "word": "8A",
+          "guess": "PATER"
+        },
+        {
+          "word": "5A",
+          "guess": "CROSBY"
+        },
+        {
+          "word": "4D",
+          "guess": "SHOEGAZE"
+        },
+        {
+          "word": "2D",
+          "guess": "CORBERAN"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

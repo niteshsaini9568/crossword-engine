@@ -1,0 +1,69 @@
+{
+  "version": 4,
+  "odds": {
+    "own_headline/1": [
+      2.19,
+      0.81
+    ],
+    "own_headline/2": [
+      10.15,
+      1.25
+    ],
+    "own_headline/3": [
+      21.85,
+      2.15
+    ],
+    "own_body/1": [
+      2.44,
+      5.56
+    ],
+    "own_body/2": [
+      3.0,
+      4.4
+    ],
+    "own_body/3": [
+      4.16,
+      4.84
+    ],
+    "other_headline/1": [
+      1.44,
+      1.56
+    ],
+    "other_headline/2": [
+      15.8,
+      4.0
+    ],
+    "other_headline/3": [
+      37.16,
+      7.84
+    ],
+    "other_body/1": [
+      1.24,
+      11.76
+    ],
+    "other_body/2": [
+      1.4,
+      10.0
+    ],
+    "other_body/3": [
+      1.96,
+      12.04
+    ]
+  },
+  "bias": {
+    "sports_fan": -0.065,
+    "entertainment_fan": -0.52,
+    "current_affairs_fan": 0.087
+  },
+  "lessons": [
+    {
+      "lesson": "Use multiple identifiers in clues to help readers from different backgrounds bridge gaps in their knowledge.",
+      "round": 4,
+      "evidence": [
+        "2D",
+        "4D",
+        "6D"
+      ]
+    }
+  ]
+}

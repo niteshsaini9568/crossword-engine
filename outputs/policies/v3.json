@@ -1,0 +1,68 @@
+{
+  "version": 3,
+  "odds": {
+    "own_headline/1": [
+      2.19,
+      0.81
+    ],
+    "own_headline/2": [
+      8.55,
+      0.85
+    ],
+    "own_headline/3": [
+      17.85,
+      1.15
+    ],
+    "own_body/1": [
+      2.44,
+      5.56
+    ],
+    "own_body/2": [
+      2.2,
+      4.0
+    ],
+    "own_body/3": [
+      2.16,
+      3.84
+    ],
+    "other_headline/1": [
+      1.44,
+      1.56
+    ],
+    "other_headline/2": [
+      13.0,
+      2.8
+    ],
+    "other_headline/3": [
+      30.16,
+      4.84
+    ],
+    "other_body/1": [
+      1.24,
+      11.76
+    ],
+    "other_body/2": [
+      1.0,
+      8.0
+    ],
+    "other_body/3": [
+      0.96,
+      7.04
+    ]
+  },
+  "bias": {
+    "sports_fan": 0.151,
+    "entertainment_fan": -0.382,
+    "current_affairs_fan": -0.144
+  },
+  "lessons": [
+    {
+      "lesson": "Avoid overly specific narrative details about recent events, as they can make clues inaccessible to readers outside that specific interest group.",
+      "round": 3,
+      "evidence": [
+        "3D",
+        "6D"
+      ]
+    }
+  ]
+}

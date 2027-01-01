@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "odds": {
+    "own_headline/1": [
+      2.19,
+      0.81
+    ],
+    "own_headline/2": [
+      4.95,
+      0.45
+    ],
+    "own_headline/3": [
+      8.85,
+      0.15
+    ],
+    "own_body/1": [
+      1.44,
+      3.56
+    ],
+    "own_body/2": [
+      1.8,
+      2.0
+    ],
+    "own_body/3": [
+      2.16,
+      0.84
+    ],
+    "other_headline/1": [
+      1.44,
+      1.56
+    ],
+    "other_headline/2": [
+      5.8,
+      2.0
+    ],
+    "other_headline/3": [
+      12.16,
+      2.84
+    ],
+    "other_body/1": [
+      0.24,
+      6.76
+    ],
+    "other_body/2": [
+      0.6,
+      4.0
+    ],
+    "other_body/3": [
+      0.96,
+      2.04
+    ]
+  },
+  "bias": {
+    "sports_fan": 0.12,
+    "entertainment_fan": -0.022,
+    "current_affairs_fan": -0.022
+  },
+  "lessons": [
+    {
+      "lesson": "Provide specific professional titles or roles to help readers narrow down the subject matter.",
+      "round": 1,
+      "evidence": [
+        "3A",
+        "4A",
+        "6A"
+      ]
+    },
+    {
+      "lesson": "Include a unique, defining activity or characteristic to distinguish the subject from others in the same field.",
+      "round": 1,
+      "evidence": [
+        "1A",
+        "3D",
+        "7A"
+      ]
+    }
+  ]
+}

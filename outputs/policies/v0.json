@@ -1,0 +1,59 @@
+{
+  "version": 0,
+  "odds": {
+    "own_headline/1": [
+      2.19,
+      0.81
+    ],
+    "own_headline/2": [
+      2.55,
+      0.45
+    ],
+    "own_headline/3": [
+      2.85,
+      0.15
+    ],
+    "own_body/1": [
+      1.44,
+      1.56
+    ],
+    "own_body/2": [
+      1.8,
+      1.2
+    ],
+    "own_body/3": [
+      2.16,
+      0.84
+    ],
+    "other_headline/1": [
+      1.44,
+      1.56
+    ],
+    "other_headline/2": [
+      1.8,
+      1.2
+    ],
+    "other_headline/3": [
+      2.16,
+      0.84
+    ],
+    "other_body/1": [
+      0.24,
+      2.76
+    ],
+    "other_body/2": [
+      0.6,
+      2.4
+    ],
+    "other_body/3": [
+      0.96,
+      2.04
+    ]
+  },
+  "bias": {
+    "sports_fan": 0.0,
+    "entertainment_fan": 0.0,
+    "current_affairs_fan": 0.0
+  },
+  "lessons": []
+}

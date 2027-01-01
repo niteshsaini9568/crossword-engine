@@ -1,0 +1,155 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-24",
+    "policy_used": "v0",
+    "policy_created": "v1",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "predicted_solved": {
+      "sports_fan": 5.39,
+      "entertainment_fan": 5.1,
+      "current_affairs_fan": 5.11
+    },
+    "creator_changed": [
+      "sports_fan: expects more solves overall (offset +0.00 to +0.12)",
+      "solve odds for own-topic headline answers at directness 2: 85% to 92%",
+      "solve odds for own-topic body answers at directness 1: 48% to 29%",
+      "solve odds for own-topic body answers at directness 2: 60% to 47%",
+      "solve odds for other-topic headline answers at directness 2: 60% to 74%",
+      "solve odds for other-topic headline answers at directness 3: 72% to 81%",
+      "solve odds for other-topic body answers at directness 2: 20% to 13%",
+      "new lesson (from 3A, 4A, 6A): Provide specific professional titles or roles to help readers narrow down the subject matter.",
+      "new lesson (from 1A, 3D, 7A): Include a unique, defining activity or characteristic to distinguish the subject from others in the same field."
+    ]
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-25",
+    "policy_used": "v1",
+    "policy_created": "v2",
+    "words_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "gave_up": {
+      "sports_fan": true,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "predicted_solved": {
+      "sports_fan": 4.33,
+      "entertainment_fan": 5.43,
+      "current_affairs_fan": 5.14
+    },
+    "creator_changed": [
+      "entertainment_fan: expects fewer solves overall (offset -0.02 to -0.31)",
+      "current_affairs_fan: expects fewer solves overall (offset -0.02 to -0.25)",
+      "solve odds for own-topic body answers at directness 2: 47% to 33%",
+      "solve odds for own-topic body answers at directness 3: 72% to 36%",
+      "solve odds for other-topic headline answers at directness 2: 74% to 82%",
+      "solve odds for other-topic headline answers at directness 3: 81% to 88%",
+      "solve odds for other-topic body answers at directness 3: 32% to 12%",
+      "retired lesson: Provide specific professional titles or roles to help readers narrow down the subject matter.",
+      "retired lesson: Include a unique, defining activity or characteristic to distinguish the subject from others in the same field.",
+      "new lesson (from 3D, 7A, 8A): Avoid referencing specific media programs or niche pop culture, as these often lead to incorrect guesses or blank entries."
+    ]
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-26",
+    "policy_used": "v2",
+    "policy_created": "v3",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "predicted_solved": {
+      "sports_fan": 5.79,
+      "entertainment_fan": 5.36,
+      "current_affairs_fan": 5.48
+    },
+    "creator_changed": [
+      "entertainment_fan: expects fewer solves overall (offset -0.31 to -0.38)",
+      "current_affairs_fan: expects more solves overall (offset -0.25 to -0.14)",
+      "solve odds for own-topic body answers at directness 1: 24% to 30%",
+      "solve odds for other-topic body answers at directness 1: 3% to 10%",
+      "retired lesson: Avoid referencing specific media programs or niche pop culture, as these often lead to incorrect guesses or blank entries.",
+      "new lesson (from 3D, 6D): Avoid overly specific narrative details about recent events, as they can make clues inaccessible to readers outside that specific interest group."
+    ]
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-27",
+    "policy_used": "v3",
+    "policy_created": "v4",
+    "words_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": true,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "predicted_solved": {
+      "sports_fan": 5.07,
+      "entertainment_fan": 4.68,
+      "current_affairs_fan": 4.84
+    },
+    "creator_changed": [
+      "sports_fan: expects fewer solves overall (offset +0.15 to -0.07)",
+      "entertainment_fan: expects fewer solves overall (offset -0.38 to -0.52)",
+      "current_affairs_fan: expects more solves overall (offset -0.14 to +0.09)",
+      "solve odds for own-topic body answers at directness 2: 35% to 41%",
+      "solve odds for own-topic body answers at directness 3: 36% to 46%",
+      "retired lesson: Avoid overly specific narrative details about recent events, as they can make clues inaccessible to readers outside that specific interest group.",
+      "new lesson (from 2D, 4D, 6D): Use multiple identifiers in clues to help readers from different backgrounds bridge gaps in their knowledge."
+    ]
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-28",
+    "policy_used": "v4",
+    "policy_created": "v5",
+    "words_solved": {
+      "sports_fan": 4,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 6
+    },
+    "gave_up": {
+      "sports_fan": false,
+      "entertainment_fan": false,
+      "current_affairs_fan": false
+    },
+    "predicted_solved": {
+      "sports_fan": 5.33,
+      "entertainment_fan": 4.9,
+      "current_affairs_fan": 5.68
+    },
+    "creator_changed": [
+      "sports_fan: expects fewer solves overall (offset -0.07 to -0.33)",
+      "entertainment_fan: expects more solves overall (offset -0.52 to -0.10)",
+      "current_affairs_fan: expects more solves overall (offset +0.09 to +0.15)",
+      "solve odds for other-topic body answers at directness 1: 10% to 19%",
+      "retired lesson: Use multiple identifiers in clues to help readers from different backgrounds bridge gaps in their knowledge.",
+      "new lesson (from 1A, 5A): Provide a secondary descriptor for proper nouns to assist readers who may recognize the person but not the specific role."
+    ]
+  }
+]

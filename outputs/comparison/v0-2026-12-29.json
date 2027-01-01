@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "v0-2026-12-29",
+  "news_date": "2026-12-29",
+  "grid": [
+    "EVERTON##",
+    "####O#E##",
+    "GIBBS#W##",
+    "##U#C#S#S",
+    "##R#A#R#O",
+    "##N###O#R",
+    "##H#BROOK",
+    "##A###M#I",
+    "GEMINI##N"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "EVERTON",
+      "clue": "Merseyside football team struggling for a win in the Premier League",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "TOSCA",
+      "clue": "Puccini opera that featured a historic television performance by Leontyne Price",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "NEWSROOM",
+      "clue": "The workplace setting of a fictional cable channel drama series created by Aaron Sorkin.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "GIBBS",
+      "clue": "Detroit Lions running back who scored twice against the New York Giants",
+      "topic": "sports",
+      "source": {
+        "title": "JJ McCarthy set for tests on injured thumb after exiting Giants’ loss to Lions",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BURNHAM",
+      "clue": "Prime Minister who has avoided directly condemning recent US military actions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
+        "url": "https://www.theguardian.com/politics/2026/dec/29/andy-burnham-avoids-risk-of-retaliation-by-pulling-punches-over-trumps-cuba-strikes-",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "SORKIN",
+      "clue": "Writer and creator of the acclaimed television drama The West Wing",
+      "topic": "entertainment",
+      "source": {
+        "title": "Aaron Sorkin’s The Newsroom was deeply romantic about journalism – and would be ‘impossible to do now’",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/aaron-sorkin-the-newsroom-hbo-journalism-series-review",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "BROOK",
+      "clue": "England cricketer whom Joe Root defended as a genius despite recent poor form",
+      "topic": "sports",
+      "source": {
+        "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GEMINI",
+      "clue": "Google artificial intelligence models targeted in a recent cybersecurity breach",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NEWSROOM"
+        },
+        {
+          "word": "1A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "8A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "6D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "TOSCA"
+        },
+        {
+          "word": "5D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4A",
+          "guess": "GIBBS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NEWSROOM"
+        },
+        {
+          "word": "1A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "8A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "6D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "COOK"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "3D",
+          "guess": "NEWSROOM"
+        },
+        {
+          "word": "8A",
+          "guess": "GEMINI"
+        },
+        {
+          "word": "6D",
+          "guess": "SORKIN"
+        },
+        {
+          "word": "5D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

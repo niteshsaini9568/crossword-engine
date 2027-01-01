@@ -1,0 +1,68 @@
+{
+  "policy_version": 4,
+  "crossings": 8,
+  "pool_size": 31,
+  "predicted_solved": {
+    "sports_fan": 5.33,
+    "entertainment_fan": 4.9,
+    "current_affairs_fan": 5.68
+  },
+  "design": {
+    "1A": {
+      "answer": "OCEAN",
+      "clue": "R&B artist whose latest song explores festive loneliness and new year resolve.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "CORBERAN",
+      "clue": "Former West Brom manager currently in talks to become Ipswich's new head coach.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "3D": {
+      "answer": "NATANZ",
+      "clue": "County site where the US Space Force reportedly observed limited activity.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 1
+    },
+    "4D": {
+      "answer": "SHOEGAZE",
+      "clue": "Genre of music featuring heavy guitar distortion and dreamy, overwhelming soundscapes.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "5A": {
+      "answer": "CROSBY",
+      "clue": "Legendary singer who broke a US chart record with his festive album.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "6D": {
+      "answer": "TRUMP",
+      "clue": "US leader who announced an attack on Havana through his own social media platform.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 1
+    },
+    "7A": {
+      "answer": "RAYA",
+      "clue": "Arsenal goalkeeper who believes the Premier League is becoming more difficult each season.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "8A": {
+      "answer": "PATER",
+      "clue": "Teenage Northampton full-back who starred in a thrilling rugby victory at Twickenham.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "policy_version": 0,
+  "crossings": 8,
+  "pool_size": 29,
+  "predicted_solved": {
+    "sports_fan": 5.29,
+    "entertainment_fan": 5.17,
+    "current_affairs_fan": 5.11
+  },
+  "design": {
+    "1D": {
+      "answer": "ROGEN",
+      "clue": "This actor was the subject of a novelist's harsh critique regarding his film appearance.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "CHIESA",
+      "clue": "The Italian midfielder scored during a wild comeback victory for his Premier League club.",
+      "topic": "sports",
+      "depth": "body",
+      "level": 1
+    },
+    "3D": {
+      "answer": "SNAPCHAT",
+      "clue": "This popular video messaging app agreed to a massive settlement over child privacy concerns.",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "4D": {
+      "answer": "CAICEDO",
+      "clue": "This Chelsea player was instrumental in securing a dominant victory against Ipswich.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "5D": {
+      "answer": "RUBIO",
+      "clue": "This American politician contacted a Cuban official to deliver a stern diplomatic ultimatum.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 1
+    },
+    "6A": {
+      "answer": "EFIRA",
+      "clue": "This Belgian-born star of French cinema spoke about overcoming her early career self-doubt.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "7A": {
+      "answer": "RASHFORD",
+      "clue": "This Manchester United forward was praised by his captain for his renewed joy in playing.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "8A": {
+      "answer": "TRAITORS",
+      "clue": "This hit reality competition series features contestants trying to identify the deceivers among them.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    }
+  }
+}

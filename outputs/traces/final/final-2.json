@@ -1,0 +1,68 @@
+{
+  "policy_version": 5,
+  "crossings": 8,
+  "pool_size": 29,
+  "predicted_solved": {
+    "sports_fan": 5.21,
+    "entertainment_fan": 5.39,
+    "current_affairs_fan": 5.56
+  },
+  "design": {
+    "1D": {
+      "answer": "ROGEN",
+      "clue": "The actor who received an unsolicited critique of his appearance from a novelist.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "2D": {
+      "answer": "CHIESA",
+      "clue": "The Liverpool forward who netted a goal with his very first touch of the match",
+      "topic": "sports",
+      "depth": "body",
+      "level": 3
+    },
+    "3D": {
+      "answer": "SNAPCHAT",
+      "clue": "The mobile app company that agreed to pay millions to settle child privacy lawsuits.",
+      "topic": "current_affairs",
+      "depth": "headline",
+      "level": 3
+    },
+    "4D": {
+      "answer": "CAICEDO",
+      "clue": "The Chelsea midfielder who was instrumental in his team's dominant victory against Ipswich.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "5D": {
+      "answer": "RUBIO",
+      "clue": "The American official who contacted a member of the Castro family regarding regional tensions.",
+      "topic": "current_affairs",
+      "depth": "body",
+      "level": 1
+    },
+    "6A": {
+      "answer": "EFIRA",
+      "clue": "The Belgian-born star of French cinema who overcame early career self-doubt to find success.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    },
+    "7A": {
+      "answer": "RASHFORD",
+      "clue": "The Manchester United forward praised by his captain for playing with renewed joy.",
+      "topic": "sports",
+      "depth": "headline",
+      "level": 3
+    },
+    "8A": {
+      "answer": "TRAITORS",
+      "clue": "The reality competition series featuring backstabbing contestants that has spawned numerous international spin-offs.",
+      "topic": "entertainment",
+      "depth": "headline",
+      "level": 3
+    }
+  }
+}

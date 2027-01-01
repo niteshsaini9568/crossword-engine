@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-25",
+  "grid": [
+    "####POPE#",
+    "######R#T",
+    "STUBB#O#H",
+    "###A##P#E",
+    "###L#BEAR",
+    "###D##R#M",
+    "#POIROT#O",
+    "###N##Y#S",
+    "#NIGHY###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "POPE",
+      "clue": "The religious leader who issued a Christmas plea for peace and warned about AI risks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+        "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "PROPERTY",
+      "clue": "The type of market asset seeing a divide between northern growth and southern price drops.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "THERMOS",
+      "clue": "A portable vessel for a hot beverage, often associated with a long-running radio castaway show.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "STUBB",
+      "clue": "The Finnish president who addressed the incident involving a suspected cruise missile over his nation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "BALDING",
+      "clue": "The long-time presenter and broadcaster set to take over the hosting duties of a famous show.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clare Balding will give a new lease of life to Desert Island Discs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/clare-balding-will-give-a-new-lease-of-life-to-desert-island-discs",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "BEAR",
+      "clue": "The wild creature currently posing an increased threat to residents in a Siberian town.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Increase in brown bear attacks as many Russian hunters fight in Ukraine",
+        "url": "https://www.theguardian.com/world/2026/dec/25/russia-brown-bear-attacks-rise",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "POIROT",
+      "clue": "The moustachioed detective character portrayed by Kenneth Branagh in a film set in Venice.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "NIGHY",
+      "clue": "The British actor whose weary voice narrates a wildlife documentary about the love lives of animals.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POPE"
+        },
+        {
+          "word": "5D",
+          "guess": "BALDING"
+        },
+        {
+          "word": "6A",
+          "guess": "BEAR"
+        },
+        {
+          "word": "2D",
+          "guess": "PROPERTY"
+        },
+        {
+          "word": "3D",
+          "guess": "TEAPOT"
+        },
+        {
+          "word": "8A",
+          "guess": "NAGUI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POPE"
+        },
+        {
+          "word": "5D",
+          "guess": "BALDING"
+        },
+        {
+          "word": "2D",
+          "guess": "PROPERTY"
+        },
+        {
+          "word": "3D",
+          "guess": "TEAPOT"
+        },
+        {
+          "word": "6A",
+          "guess": "BEAR"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "POPE"
+        },
+        {
+          "word": "2D",
+          "guess": "PROPERTY"
+        },
+        {
+          "word": "3D",
+          "guess": "TEAPOT"
+        },
+        {
+          "word": "6A",
+          "guess": "BEAR"
+        },
+        {
+          "word": "5D",
+          "guess": "BALDING"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "RIGBY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}
