@@ -2,7 +2,7 @@
 
 The cache makes an interrupted run cheap to restart: finished calls are replayed.
 """
-import hashlib, json, re, time, urllib.error, urllib.request
+import hashlib, json, os, re, time, urllib.error, urllib.request
 from .common import ROOT, need, read_json, write_json
 
 
@@ -23,6 +23,8 @@ class LLM:
         self.models = {"creator": need("CREATOR_MODEL"), "player": need("PLAYER_MODEL")}
         self.cache = ROOT / "cache" / "llm"
         self.no_temperature = set()
+        self.gap = 60 / float(os.environ.get("LLM_MAX_PER_MINUTE") or 6000)  # seconds between calls to one model
+        self.last = {}
         self.used = []  # (task, cache file) for the puzzle being made
 
     def ask(self, role, task, system, user, temperature=0.0, check=None, meta=None):
@@ -60,7 +62,12 @@ class LLM:
                 path.unlink(missing_ok=True)
 
     def _post(self, model, messages, temperature):
+        error = ""
         for attempt in range(8):
+            pause = self.last[model] + self.gap - time.monotonic() if model in self.last else 0
+            if pause > 0:
+                time.sleep(pause)
+            self.last[model] = time.monotonic()
             body = {"model": model, "messages": messages}
             if model not in self.no_temperature:
                 body["temperature"] = temperature
@@ -77,6 +84,7 @@ class LLM:
                     continue
                 if e.code != 429 and e.code < 500:
                     raise SystemExit(f"LLM API error {e.code}: {detail}")
+                error = f" Last error {e.code}: {detail}"
                 try:
                     wait = float(e.headers.get("Retry-After", ""))
                 except ValueError:
@@ -85,4 +93,4 @@ class LLM:
                 wait = 2 ** attempt
             time.sleep(min(wait, 90))
         raise SystemExit("LLM API is still failing or rate-limited. Run the same command again later; "
-                         "finished calls are cached.")
+                         "finished calls are cached." + error)

@@ -65,6 +65,17 @@ class TestClients(unittest.TestCase):
         self.assertEqual(len(SEEN), 4)  # the second ask came from the cache
         self.assertNotIn("temperature", SEEN[-1])
 
+    def test_calls_to_one_model_are_spaced_out(self):
+        REPLIES.extend([(200, '{"ok": true}')] * 3)
+        with mock.patch.dict(os.environ, {"LLM_MAX_PER_MINUTE": "6"}):
+            client = llm.LLM()
+        with mock.patch("time.sleep") as sleep:
+            client.ask("creator", "t", "s", "one")
+            client.ask("player", "t", "s", "two")  # another model has its own limit
+            sleep.assert_not_called()
+            client.ask("creator", "t", "s", "three")
+        self.assertTrue(8 < sleep.call_args[0][0] <= 10)
+
     def test_failed_puzzle_is_not_replayed_from_cache(self):
         class Scripted(llm.LLM):
             healthy, sim = False, SimLLM()
